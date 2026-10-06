@@ -10,6 +10,11 @@ Runic is an open-source macOS menu bar app for seeing AI usage across the provid
 - [Releases](https://github.com/sriinnu/Runic/releases)
 - [Runic on Product Hunt](https://www.producthunt.com/products/runic)
 
+## Beyond the menu bar
+
+- **[[CLI]]** — `runic` gives you the same usage, cost and insights in a terminal, a script or CI, plus a local OTLP collector for your own apps.
+- **[[MCP]]** — a local MCP server so Claude Code, Codex, Cursor or any MCP client can ask Runic about your quota and credits, with a package format for adding your own tools.
+
 ## Screenshots
 
 ### Menu bar
