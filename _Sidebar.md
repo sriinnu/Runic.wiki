@@ -1,8 +1,20 @@
 **Runic**
 
 - [[Home]]
+- [[Themes and Skins|Themes-and-Skins]]
+- [[Providers]]
+- [[Claude]]
+
+**Tools**
+
 - [[CLI]]
 - [[MCP]]
+
+**Project**
+
+- [[Architecture]]
+- [[Contributing]]
+- [[Release and ops|Release-and-Ops]]
 
 **Links**
 
