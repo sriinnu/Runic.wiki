@@ -19,7 +19,7 @@ Build from source: `swift build -c release --product RunicCLI` (binary at `.buil
 | --- | --- |
 | `runic` / `runic usage` | Current quota windows, reset times and credits per provider. Text or JSON. |
 | `runic cost` | Local token cost for Claude and Codex from Runic's 30-day relay plus today's logs. No network. |
-| `runic insights` | Analyze local usage logs: daily, session, blocks, models, projects, compaction, comparative, efficiency. |
+| `runic insights` | Analyze local usage logs: daily, peak, session, blocks, models, projects, compaction, comparative, efficiency. `--view peak` prints each provider's busiest three-hour slot over the last seven days (2.14.0+). |
 | `runic otel-collect` | Local OTLP/HTTP JSON collector for GenAI telemetry from your own apps. |
 | `runic mcp …` | Run and manage the local MCP server. See [[MCP]]. |
 
