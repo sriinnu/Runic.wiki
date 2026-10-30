@@ -97,13 +97,13 @@ Claude and Codex are read from their local JSONL ledgers. Other providers, inclu
 
 ### `runic otel-collect`
 
-A small local OTLP/HTTP JSON endpoint so your own apps can report GenAI usage to Runic. Accepts JSON at `/v1/traces` and `/v1/logs`, keeps only metric fields (tokens, model, project), and never persists prompt or response content. The same process serves a local event stream at `/events` and `/v1/events` (SSE with `Accept: text/event-stream`, NDJSON with `Accept: application/x-ndjson`).
+A small local OTLP/HTTP JSON endpoint so your own apps can report GenAI usage to Runic. It binds only to loopback (`127.0.0.1`, `localhost` or `::1`) and requires the per-run `Authorization: Bearer <token>` header it prints when it starts; configure that header in each local exporter, and expect a new token after a restart. Accepts JSON at `/v1/traces` and `/v1/logs`, keeps only metric fields (tokens, model, project), and never persists prompt or response content. The same process serves a local event stream at `/events` and `/v1/events` (SSE with `Accept: text/event-stream`, NDJSON with `Accept: application/x-ndjson`), behind the same token.
 
 ```
 runic otel-collect --port 4318
 runic otel-collect --once --input ./otel-payload.json
 cat payload.json | runic otel-collect --once --input -
-curl -N -H 'Accept: text/event-stream' http://127.0.0.1:4318/events
+curl -N -H "Authorization: Bearer $RUNIC_OTEL_TOKEN" -H 'Accept: text/event-stream' http://127.0.0.1:4318/events
 ```
 
 Options: `--port` (default 4318), `--host` (default 127.0.0.1), `--output`, `--input`, `--default-provider` (when telemetry omits `gen_ai.system`), `--once`. OTLP JSON only, not protobuf.
