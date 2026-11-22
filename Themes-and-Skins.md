@@ -1,14 +1,15 @@
 # Themes and skins
 
-Runic has 11 themes. A theme is **tokens**: colours, type families, corner radius, motion, density. A **skin** is the kit those tokens are drawn with: how each page is composed and what the chrome looks like. Several themes can share a skin and differ only in tokens, and a new theme with a new skin changes the *metaphor* of the panel, not just its colours.
+Runic has 12 themes. A theme is **tokens**: colours, type families, corner radius, motion, density. A **skin** is the kit those tokens are drawn with: how each page is composed and what the chrome looks like. Several themes can share a skin and differ only in tokens, and a new theme with a new skin changes the *metaphor* of the panel, not just its colours.
 
 Pick one in **Settings → Appearance**. The font picker defaults to **Theme default**, which follows the theme's own typeface; any family you pick overrides it.
 
-## The eight kits
+## The nine kits
 
 | Theme | Skin | The idea | Faces |
 | --- | --- | --- | --- |
 | Glass | LiquidGlass | Default translucent dark glass with specular bevels and capillary quota bars. | Mona Sans, JetBrains Mono |
+| Atelier | Atelier | Adaptive Swiss-Nordic architectural studio (`18px` dot-grid paper / night elevation) with a Quota Skyline overview hero, sharp `1px` spec sheets, `9999px` pill tabs, and blueprint cobalt crop-marks. | Geist, Geist Mono |
 | Meridian | Meridian | Adaptive Swiss astronomical chronometer (Porcelain Enamel light / Grand Feu Midnight dark) with a 200° power-reserve sub-dial, Dauphine hand, railway gauges, and ruby pivot jewels. | Fraunces, Manrope, Geist Mono |
 | Relief | Relief | Tactile neomorphic paper surfaces with sculpted recessed wells and embossed dials. | Space Grotesk, IBM Plex Mono |
 | Gazette | Gazette | A printed broadsheet: masthead, lead story, columns, pull quote, dotted leaders. | Fraunces, Manrope |
@@ -22,16 +23,20 @@ System, Dark and Terminal draw with the standard kit. Previously retired themes 
 <table>
 <tr>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-liquidglass.jpg" width="240" alt="Glass, LiquidGlass skin"><br>Glass · LiquidGlass</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-atelier.jpg" width="240" alt="Atelier, daylight architectural studio skin"><br>Atelier · Light</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-atelier-dark.jpg" width="240" alt="Atelier, night elevation architectural studio skin"><br>Atelier · Dark</td>
+</tr>
+<tr>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-meridian.jpg" width="240" alt="Meridian, Grand Feu dark chronometer skin"><br>Meridian · Dark</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-meridian-light.jpg" width="240" alt="Meridian, Porcelain light chronometer skin"><br>Meridian · Light</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-relief.jpg" width="240" alt="Relief"><br>Relief</td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-relief.jpg" width="240" alt="Relief"><br>Relief</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-gazette.jpg" width="240" alt="Gazette"><br>Gazette</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-sumi.jpg" width="240" alt="Sumi"><br>Sumi</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-drafting.jpg" width="240" alt="Blueprint, Drafting skin"><br>Blueprint · Drafting</td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-drafting.jpg" width="240" alt="Blueprint, Drafting skin"><br>Blueprint · Drafting</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-departures.jpg" width="240" alt="Departures"><br>Departures</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-flightdeck.jpg" width="240" alt="Flight deck"><br>Flight deck</td>
 </tr>
