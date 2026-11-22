@@ -1,38 +1,39 @@
 # Themes and skins
 
-Runic has 13 themes. A theme is **tokens**: colours, type families, corner radius, motion, density. A **skin** is the kit those tokens are drawn with: how each page is composed and what the chrome looks like. Several themes can share a skin and differ only in tokens, and a new theme with a new skin changes the *metaphor* of the panel, not just its colours.
+Runic has 11 themes. A theme is **tokens**: colours, type families, corner radius, motion, density. A **skin** is the kit those tokens are drawn with: how each page is composed and what the chrome looks like. Several themes can share a skin and differ only in tokens, and a new theme with a new skin changes the *metaphor* of the panel, not just its colours.
 
 Pick one in **Settings → Appearance**. The font picker defaults to **Theme default**, which follows the theme's own typeface; any family you pick overrides it.
 
-## The seven kits
+## The eight kits
 
 | Theme | Skin | The idea | Faces |
 | --- | --- | --- | --- |
+| Glass | LiquidGlass | Default translucent dark glass with specular bevels and capillary quota bars. | Mona Sans, JetBrains Mono |
+| Meridian | Meridian | Adaptive Swiss astronomical chronometer (Porcelain Enamel light / Grand Feu Midnight dark) with a 200° power-reserve sub-dial, Dauphine hand, railway gauges, and ruby pivot jewels. | Fraunces, Manrope, Geist Mono |
+| Relief | Relief | Tactile neomorphic paper surfaces with sculpted recessed wells and embossed dials. | Space Grotesk, IBM Plex Mono |
 | Gazette | Gazette | A printed broadsheet: masthead, lead story, columns, pull quote, dotted leaders. | Fraunces, Manrope |
 | Sumi | Sumi | Ink on washi: hanko seals, brush-stroke gauges, an ensō for the day's average, dry-brush rules. | Shippori Mincho, Zen Kaku Gothic New |
 | Blueprint | Drafting | An engineering sheet: dimensioned bars, 45° hatching, callouts, a title block. | Geist, Geist Mono |
-| Retro | Instrument | A 1970s bench instrument: VU meters, LCDs, keycaps that press in, corner screws. | Archivo Narrow, Space Mono |
 | Departures | Departures | A split-flap board. Every reset is a departure with a gate, a time and a status. | Barlow, Barlow Condensed |
 | Flight deck | FlightDeck | An avionics primary flight display. Usage is a tape; pace is the attitude indicator. | B612, B612 Mono |
-| Receipt | Receipt | Thermal paper. Every ping prints a receipt with line items, a stamp and a barcode. | Courier Prime |
 
-System, Dark, Glass, Terminal, Yantra and Relief draw with the standard kit.
+System, Dark and Terminal draw with the standard kit. Previously retired themes (`retro`, `receipt`, `yantra`) migrate automatically on load (`retro` → `relief`, `receipt` → `gazette`, `yantra` → `meridian`).
 
 <table>
 <tr>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-liquidglass.jpg" width="240" alt="Glass, LiquidGlass skin"><br>Glass · LiquidGlass</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-meridian.jpg" width="240" alt="Meridian, Grand Feu dark chronometer skin"><br>Meridian · Dark</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-meridian-light.jpg" width="240" alt="Meridian, Porcelain light chronometer skin"><br>Meridian · Light</td>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-relief.jpg" width="240" alt="Relief"><br>Relief</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-gazette.jpg" width="240" alt="Gazette"><br>Gazette</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-sumi.jpg" width="240" alt="Sumi"><br>Sumi</td>
-<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-drafting.jpg" width="240" alt="Blueprint, Drafting skin"><br>Blueprint · Drafting</td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-instrument.jpg" width="240" alt="Retro, Instrument skin"><br>Retro · Instrument</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-drafting.jpg" width="240" alt="Blueprint, Drafting skin"><br>Blueprint · Drafting</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-departures.jpg" width="240" alt="Departures"><br>Departures</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-flightdeck.jpg" width="240" alt="Flight deck"><br>Flight deck</td>
-</tr>
-<tr>
-<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-receipt.jpg" width="240" alt="Receipt"><br>Receipt</td>
-<td></td>
-<td></td>
 </tr>
 </table>
 

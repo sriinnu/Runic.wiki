@@ -6,7 +6,7 @@
 
 | Method | How |
 | --- | --- |
-| From the app | **Settings → Performance → Refresh & Safety → Install CLI**. Symlinks `RunicCLI` to `/usr/local/bin/runic` and `/opt/homebrew/bin/runic`. |
+| From the app | **Settings → General → Install CLI**. Symlinks `RunicCLI` to `/usr/local/bin/runic` and `/opt/homebrew/bin/runic`. |
 | From the repo | `./bin/install-runic-cli.sh` (same symlink targets) |
 | Manual | `ln -sf "/Applications/Runic.app/Contents/Helpers/RunicCLI" /usr/local/bin/runic` |
 | Linux | Download `RunicCLI-<tag>-linux-<arch>.tar.gz` from [Releases](https://github.com/sriinnu/Runic/releases) (x86_64 and aarch64), extract, run `./runic`. |

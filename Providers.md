@@ -9,12 +9,12 @@ Runic tries a provider's strategies **in order** and uses the first that answers
 | Provider | Strategies, in order | Notes |
 | --- | --- | --- |
 | Codex | OAuth (`~/.codex/auth.json`) → web dashboard → CLI RPC → CLI PTY `/status` | Today's cost comes from `~/.codex/sessions`; older days from the relay. Pro plans report only a weekly cap since October 2026: the card titles it **Weekly** and shows no 5h row, like codex's own `/status`. |
-| Claude | OAuth API → web API → CLI PTY | See [[Claude]]. |
-| Gemini | OAuth via the Gemini CLI's credentials | |
+| Claude | OAuth API → web API → CLI PTY | Surfaces live plan tiers (`Pro`, `Max 5x`, `Max 20x`, `Ultra`). See [[Claude]]. |
+| Gemini | OAuth via the Gemini CLI's credentials | Google deprecated personal Gemini CLI OAuth upstream; use Antigravity for Google AI Pro/Ultra quotas. |
 | Cursor | Browser cookies → stored WebKit session | On-demand spend shown without a gauge when the plan is unlimited. |
 | Droid / Factory | Cookies → stored tokens → local storage → WorkOS | |
 | Copilot | Device-flow token → `copilot_internal` API | |
-| Antigravity | Local LSP / HTTP probe | |
+| Antigravity | Local `agy` CLI (`/usage`) → Local LSP / HTTP probe | Reads all model quota windows and plan labels (`Google AI Ultra` / `Pro`) with desktop fallback. |
 | Muse Code (Meta) | Local `muse` CLI `/usage` | An explicit API mode uses a pay-as-you-go key. |
 | opencode | Local session logs | History only, no live gauge. |
 

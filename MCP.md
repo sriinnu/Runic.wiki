@@ -4,7 +4,7 @@ Runic ships a local [MCP](https://modelcontextprotocol.io) server so an AI clien
 
 ## Connect a client
 
-In **Settings → Sync → Integrations → Runic MCP**, choose **Copy client config**. It looks like this (adjust the path if Runic lives somewhere other than `/Applications`):
+In **Settings → Integrations → Runic MCP**, choose **Copy client config**. It looks like this (adjust the path if Runic lives somewhere other than `/Applications`):
 
 ```json
 {
@@ -56,7 +56,7 @@ runic mcp enable|disable <id>   Toggle an installed plugin
 
 ## Local tool packages
 
-You can add your own tools without rebuilding Runic. Runic discovers packages in direct child folders of `~/Library/Application Support/Runic/mcpservers/` (**Settings → Sync → Integrations → Runic MCP → Open mcpservers**) within a few seconds, or you can register a folder elsewhere with **Add folder** / `runic mcp add <path>`. A connected client may need to reconnect to see new tools.
+You can add your own tools without rebuilding Runic. Runic discovers packages in direct child folders of `~/Library/Application Support/Runic/mcpservers/` (**Settings → Integrations → Runic MCP → Open mcpservers**) within a few seconds, or you can register a folder elsewhere with **Add folder** / `runic mcp add <path>`. A connected client may need to reconnect to see new tools.
 
 A package is a folder with `runic-mcp-plugin.json` and an executable:
 
