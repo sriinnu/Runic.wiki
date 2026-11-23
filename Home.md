@@ -17,7 +17,7 @@ Runic is an open-source macOS menu bar app for seeing AI usage across the provid
 
 ## Twelve themes, nine kits
 
-Runic is not one look with twelve palettes. Atelier is an adaptive architectural studio sheet with dot-grid paper and a Quota Skyline, Meridian is an adaptive Swiss astronomical chronometer, Glass is translucent capillary gauges, Relief is tactile sculpted wells, Sumi is ink on washi, Departures is a split-flap board, Flight deck is an avionics display. See **[[Themes and Skins|Themes-and-Skins]]**.
+Runic is not one look with twelve palettes. Atelier is an adaptive architectural studio sheet with dot-grid paper and a Quota Skyline, Gazette is an adaptive WSJ/NYT broadsheet in Morning and Evening editions, Meridian is an adaptive Swiss astronomical chronometer, Glass is translucent capillary gauges, Relief is tactile sculpted wells, Sumi is ink on washi, Departures is a split-flap board, Flight deck is an avionics display. See **[[Themes and Skins|Themes-and-Skins]]**.
 
 ## Under the hood
 

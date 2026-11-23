@@ -12,7 +12,7 @@ Pick one in **Settings → Appearance**. The font picker defaults to **Theme def
 | Atelier | Atelier | Adaptive Swiss-Nordic architectural studio (`18px` dot-grid paper / night elevation) with a Quota Skyline overview hero, sharp `1px` spec sheets, `9999px` pill tabs, and blueprint cobalt crop-marks. | Geist, Geist Mono |
 | Meridian | Meridian | Adaptive Swiss astronomical chronometer (Porcelain Enamel light / Grand Feu Midnight dark) with a 200° power-reserve sub-dial, Dauphine hand, railway gauges, and ruby pivot jewels. | Fraunces, Manrope, Geist Mono |
 | Relief | Relief | Tactile neomorphic paper surfaces with sculpted recessed wells and embossed dials. | Space Grotesk, IBM Plex Mono |
-| Gazette | Gazette | A printed broadsheet: masthead, lead story, columns, pull quote, dotted leaders. | Fraunces, Manrope |
+| Gazette | Gazette | Adaptive WSJ / NY Times broadsheet (Morning Edition warm newsprint / Evening Edition dark newsprint) with Baskerville mastheads, Georgia numerals & italics, Archivo Narrow datelines, and crisp ink rules. | Baskerville, Georgia, Archivo Narrow |
 | Sumi | Sumi | Ink on washi: hanko seals, brush-stroke gauges, an ensō for the day's average, dry-brush rules. | Shippori Mincho, Zen Kaku Gothic New |
 | Blueprint | Drafting | An engineering sheet: dimensioned bars, 45° hatching, callouts, a title block. | Geist, Geist Mono |
 | Departures | Departures | A split-flap board. Every reset is a departure with a gate, a time and a status. | Barlow, Barlow Condensed |
@@ -32,11 +32,12 @@ System, Dark and Terminal draw with the standard kit. Previously retired themes 
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-relief.jpg" width="240" alt="Relief"><br>Relief</td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-gazette.jpg" width="240" alt="Gazette"><br>Gazette</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-gazette.jpg" width="240" alt="Gazette, Morning Edition broadsheet skin"><br>Gazette · Light</td>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-gazette-dark.jpg" width="240" alt="Gazette, Evening Edition dark broadsheet skin"><br>Gazette · Dark</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-sumi.jpg" width="240" alt="Sumi"><br>Sumi</td>
-<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-drafting.jpg" width="240" alt="Blueprint, Drafting skin"><br>Blueprint · Drafting</td>
 </tr>
 <tr>
+<td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-drafting.jpg" width="240" alt="Blueprint, Drafting skin"><br>Blueprint · Drafting</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-departures.jpg" width="240" alt="Departures"><br>Departures</td>
 <td align="center"><img src="https://raw.githubusercontent.com/wiki/sriinnu/Runic/images/theme-flightdeck.jpg" width="240" alt="Flight deck"><br>Flight deck</td>
 </tr>
